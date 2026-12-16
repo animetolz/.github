@@ -1,4 +1,4 @@
-**[Animetolz](https://animetolz.com/)** is a free, browser-based suite of seven interactive anime planning and tracking tools backed by a maintained 40,000+ entry anime database—with zero login or popups required.
+**[Animetolz](https://animetolz.com/)** is a free, browser-based suite of six interactive anime planning and tracking tools backed by a maintained 40,000+ entry anime database—with zero login or popups required.
 
 ## Interactive Anime Tools
 
